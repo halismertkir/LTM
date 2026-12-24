@@ -17,20 +17,20 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.11.0",
-    "@electric-sql/pglite": "^0.5.17",
-    "@electric-sql/pglite-pgvector": "^0.0.18",
-    "@fastify/cookie": "^11.1.5",
-    "@fastify/multipart": "^10.1.9",
+    "@anthropic-ai/sdk": "^1.23.0",
+    "@electric-sql/pglite": "^0.6.4",
+    "@electric-sql/pglite-pgvector": "^0.1.3",
+    "@fastify/cookie": "^11.1.6",
+    "@fastify/multipart": "^10.1.10",
     "@fastify/static": "^10.1.12",
-    "@fastify/websocket": "^11.3.7",
+    "@fastify/websocket": "^11.3.8",
     "@ltm/core": "workspace:*",
     "@ltm/protocol": "workspace:*",
     "@ltm/providers": "workspace:*",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.10",
     "pg": "^8.23.1",
     "pino": "^10.4.0",
-    "ws": "^8.23.0",
+    "ws": "^8.23.4",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -38,8 +38,8 @@
     "@types/pg": "^8.23.1",
     "@types/ws": "^8.18.2",
     "esbuild": "^0.28.2",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
